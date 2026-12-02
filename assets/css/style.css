@@ -25,7 +25,7 @@
 body{
     font-family: var(--font-body);
     font-size: 1rem;
-    background-color: #ffffff;
+    background-color: var(--pozadie-svetla);
     color: var(--text-tmavy);
     margin: 0;
 }
@@ -91,7 +91,7 @@ h1, h2, h3{
       color: #ffffff;
       text-align: center;
       gap: var(--medzera-m);
-      
+      padding-bottom: 10px;
 }
 
 .hero__odstavec{
@@ -107,6 +107,8 @@ h1, h2, h3{
     font-weight: 600;
     background-size: 45;                                           
     gap: var(--medzera-s);
+    border-radius: 3px;
+
     
 }
 
@@ -117,4 +119,89 @@ h1, h2, h3{
 .vyhody{
     display: grid;
     grid-template-columns: 1fr;
+}
+
+.sekcia__nadpis{
+    text-align: center;
+}
+
+.vyhoda__1{
+   margin: 25px;
+   background-color: var(--pozadie-biela);
+   border-radius: 3px;
+   box-shadow: 0px 2px 8px rgb(0, 0, 0, 0.1) ;
+
+}
+
+.vyhoda__1:hover{
+   transform: translateY(-8px);
+   transition: 0.3s;
+}
+
+
+.vyhoda__2{
+   margin: 25px;
+   background-color: var(--pozadie-biela);
+   border-radius: 3px;
+   box-shadow: 0px 2px 8px rgb(0, 0, 0, 0.1) ;
+
+}
+
+.vyhoda__2:hover{
+   transform: translateY(-8px);
+   transition: 0.3s;
+}
+
+.vyhoda__3{
+   margin: 25px;
+   background-color: var(--pozadie-biela);
+   border-radius: 3px;
+   box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1) ;
+
+}
+
+.vyhoda__3:hover{
+   transform: translateY(-8px);
+   transition: 0.3s;
+}
+
+
+.vyhody__nazov{
+   font-family: var(--font-nadpisy); 
+   color: #2563eb;
+}
+
+.vyhody__text{
+ font-family: var(--font-nadpisy); 
+   color: var(--text-stredny);
+}
+
+.kontajner{
+    max-width: 1200px;
+    margin: 0   auto;
+    padding: 0 var(--medzera-s);
+}
+
+.sekcia{
+    background-color: var(--pozadie-svetla);
+    padding: var(--medzera-xl) 0;
+}
+
+.text{
+    color: #6b7280;
+}
+
+.tlacidlo{
+    color: var(--pozadie-biela);
+    background-color: #f97316;
+    border-radius: 3px;
+}
+
+.tlacidlo:hover{
+    background-color: #a05620;
+    margin: 25px;
+}
+
+.cena{
+    color: #f97316;
 }
